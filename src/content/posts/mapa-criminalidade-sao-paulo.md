@@ -1,6 +1,6 @@
 ---
-title: "Criminalidade no Butantã: roubos caíram 53%, mas furtos subiram 36%"
-description: "Mapa gratuito com dados da SSP-SP mostra a criminalidade no distrito do Butantã: roubos em queda, furtos em alta. Compare anos, ruas e distritos de São Paulo."
+title: "Criminalidade no Butantã: como os registros mudaram de 2022 a 2026"
+description: "O total de boletins no distrito do Butantã caiu 4,1% entre 2022 e 2026. Veja a criminalidade geral ano a ano, com dados da SSP-SP, e consulte o mapa."
 date: "2026-12-23"
 category: "Segurança"
 tags: ["mapa da criminalidade", "mapa de roubos em São Paulo", "segurança no Butantã", "SSP-SP", "furto de celular", "roubo de veículo"]
@@ -16,17 +16,21 @@ Antes de alugar uma kitnet, mudar de bairro ou escolher o caminho da volta para 
 
 [Abrir o mapa](/crimemap)
 
-## Quanto a criminalidade mudou no Butantã
+## A criminalidade geral no Butantã
 
-Somando todos os tipos de boletim no **distrito do Butantã**, de janeiro a outubro:
+Somando todos os tipos de boletim no **distrito do Butantã**, sempre de janeiro a outubro:
 
-| Boletins (jan–out) | 2022 | 2026 | Variação |
-|---|---|---|---|
-| Roubos | 1.331 | 629 | −52,7% |
-| Furtos | 1.414 | 1.929 | +36,4% |
-| Todos os registros | 2.947 | 2.825 | −4,1% |
+| Ano | Boletins | Variação sobre o ano anterior |
+|---|---|---|
+| 2022 | 2.947 | — |
+| 2023 | 2.829 | −4,0% |
+| 2024 | 2.934 | +3,7% |
+| 2025 | 2.773 | −5,5% |
+| 2026 | 2.825 | +1,9% |
 
-Ou seja: os roubos caíram pela metade, mas o total diminuiu pouco, porque os furtos cresceram. Essa soma não inclui a base específica de celulares (ela se sobrepõe a roubos e furtos) nem crimes sexuais.
+De 2022 para 2026, o total **caiu 4,1%**. É uma redução pequena, com altos e baixos no meio do caminho. Por dentro do total, os roubos diminuíram e os furtos aumentaram.
+
+A soma começa em 2022 porque a SSP não publica em formato aberto todos os tipos de crime antes disso. Ela não inclui a base específica de celulares (que se sobrepõe a roubos e furtos) nem crimes sexuais.
 
 ## O que dá para fazer no mapa
 
@@ -36,32 +40,6 @@ Ou seja: os roubos caíram pela metade, mas o total diminuiu pouco, porque os fu
 - **Comparar anos:** ver a variação de cada tipo de crime, por distrito ou na cidade inteira.
 - **Desenhar uma área:** traçar um círculo ou polígono em volta de um endereço e ver a série ano a ano.
 - **Exportar:** baixar tabelas e imagens em CSV, Excel, PNG ou PDF.
-
-## O que os dados mostram na cidade de São Paulo
-
-Para comparar de forma justa, a tabela usa **sempre o período de janeiro a outubro** (a base vai até 31 de outubro de 2026).
-
-| Boletins (jan–out) | 2019 | 2022 | 2026 | 2026 vs. 2019 |
-|---|---|---|---|---|
-| Roubo de celular | 78.384 | 69.660 | 41.029 | −47,7% |
-| Furto de celular | 68.905 | 65.384 | 73.095 | +6,1% |
-| Roubo de veículo | 11.824 | 11.564 | 5.394 | −54,4% |
-| Furto de veículo | 26.499 | 29.797 | 28.443 | +7,3% |
-
-Nos registros, os **roubos** (com violência ou ameaça) caíram bastante, enquanto os **furtos** (sem violência) subiram um pouco em relação a 2019.
-
-## E no Butantã?
-
-No **distrito do Butantã**, no mesmo intervalo de janeiro a outubro:
-
-| Boletins (jan–out) | 2019 | 2022 | 2026 | 2026 vs. 2019 |
-|---|---|---|---|---|
-| Roubo de celular | 696 | 874 | 296 | −57,5% |
-| Furto de celular | 603 | 566 | 663 | +10,0% |
-| Roubo de veículo | 109 | 142 | 23 | −78,9% |
-| Furto de veículo | 139 | 142 | 200 | +43,9% |
-
-Para quem mora ou pretende morar na região, o ponto de atenção está no furto: **veículo estacionado na rua e celular à mostra** aparecem entre os registros que cresceram.
 
 ## Como consultar o seu endereço
 
