@@ -13,6 +13,9 @@ const nextConfig: NextConfig = {
       { protocol: 'https', hostname: 'live.staticflickr.com' },
     ],
   },
+  async rewrites() {
+    return [{ source: '/crimemap', destination: '/crimemap/index.html' }]
+  },
   async redirects() {
     return [
       {

@@ -1,3 +1,4 @@
+import { localeUrl } from '@/lib/url'
 import { Link } from '@/i18n/navigation'
 import { Metadata } from 'next'
 import { 
@@ -18,7 +19,7 @@ export async function generateMetadata({ params }: SobrePageProps): Promise<Meta
   const t = await getTranslations('about')
   const title = t('title')
   const description = t('description')
-  const url = `https://blog.laur.com.br/${locale}/sobre`
+  const url = localeUrl(locale, `/sobre`)
 
   return {
     title,
@@ -27,9 +28,9 @@ export async function generateMetadata({ params }: SobrePageProps): Promise<Meta
     alternates: {
       canonical: url,
       languages: {
-        pt: 'https://blog.laur.com.br/pt/sobre',
-        en: 'https://blog.laur.com.br/en/sobre',
-        es: 'https://blog.laur.com.br/es/sobre',
+        pt: localeUrl('pt', '/sobre'),
+        en: localeUrl('en', '/sobre'),
+        es: localeUrl('es', '/sobre'),
       },
     },
   }

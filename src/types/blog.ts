@@ -1,4 +1,6 @@
 export interface PostMetadata {
+  app?: string
+  appLabel?: string
   title: string
   description: string
   date: string

@@ -1,3 +1,4 @@
+import { localeUrl } from '@/lib/url'
 import { Metadata } from 'next'
 import { getTranslations } from 'next-intl/server'
 
@@ -11,7 +12,7 @@ export async function generateMetadata({ params }: ContatoLayoutProps): Promise<
   const t = await getTranslations('contact')
   const title = t('title')
   const description = t('description')
-  const url = `https://blog.laur.com.br/${locale}/contato`
+  const url = localeUrl(locale, `/contato`)
 
   return {
     title,
@@ -20,9 +21,9 @@ export async function generateMetadata({ params }: ContatoLayoutProps): Promise<
     alternates: {
       canonical: url,
       languages: {
-        pt: 'https://blog.laur.com.br/pt/contato',
-        en: 'https://blog.laur.com.br/en/contato',
-        es: 'https://blog.laur.com.br/es/contato',
+        pt: localeUrl('pt', '/contato'),
+        en: localeUrl('en', '/contato'),
+        es: localeUrl('es', '/contato'),
       },
     },
   }

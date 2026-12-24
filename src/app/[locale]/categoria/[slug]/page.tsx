@@ -1,3 +1,4 @@
+import { localeUrl } from '@/lib/url'
 import { notFound } from 'next/navigation'
 import { getPostsByCategory, getAllCategories } from '@/lib/posts'
 import CategoryPostsClient from '@/components/CategoryPostsClient'
@@ -31,7 +32,7 @@ export async function generateMetadata({ params }: CategoryPageProps): Promise<M
 
   const title = `${cat.name} — Artigos e Guias`
   const description = cat.description || `Todos os artigos sobre ${cat.name} no Butantã. Guias completos para estudantes.`
-  const url = `https://blog.laur.com.br/${locale}/categoria/${slug}`
+  const url = localeUrl(locale, `/categoria/${slug}`)
 
   return {
     title,
@@ -40,9 +41,9 @@ export async function generateMetadata({ params }: CategoryPageProps): Promise<M
     alternates: {
       canonical: url,
       languages: {
-        pt: `https://blog.laur.com.br/pt/categoria/${slug}`,
-        en: `https://blog.laur.com.br/en/categoria/${slug}`,
-        es: `https://blog.laur.com.br/es/categoria/${slug}`,
+        pt: localeUrl('pt', `/categoria/${slug}`),
+        en: localeUrl('en', `/categoria/${slug}`),
+        es: localeUrl('es', `/categoria/${slug}`),
       },
     },
   }

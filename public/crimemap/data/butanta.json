@@ -1,0 +1,252 @@
+{
+ "refs": {
+  "bnh": {
+   "name": "BNH",
+   "ref": "Rua Emmanuel Guedes",
+   "ll": [
+    -46.72681,
+    -23.578035
+   ]
+  },
+  "vila_indiana": {
+   "name": "Vila Indiana",
+   "ref": "Cruzamento Rua Corinto × Rua Sousa Reis",
+   "ll": [
+    -46.728295,
+    -23.569972
+   ]
+  }
+ },
+ "streets": [
+  {
+   "query": "Avenida Corifeu de Azevedo Marques",
+   "key": "avenida corifeu azevedo marques",
+   "name": "Avenida Coripheu de Azevedo Marques",
+   "score": 1.0,
+   "n50": 270
+  },
+  {
+   "query": "Avenida Vital Brasil",
+   "key": "avenida vital brasil",
+   "name": "Avenida Vital Brasil",
+   "score": 1.0,
+   "n50": 53
+  },
+  {
+   "query": "Avenida Professor Francisco Morato",
+   "key": "avenida profesor francisco morato",
+   "name": "Avenida Professor Francisco Morato",
+   "score": 1.0,
+   "n50": 259
+  },
+  {
+   "query": "Rodovia Raposo Tavares",
+   "key": "rodovia raposo tavares",
+   "name": "Rodovia Raposo Tavares",
+   "score": 1.0,
+   "n50": 740
+  },
+  {
+   "query": "Avenida Escola Politécnica",
+   "key": "avenida escola politecnica",
+   "name": "Avenida Escola Politécnica",
+   "score": 1.0,
+   "n50": 274
+  },
+  {
+   "query": "Avenida do Rio Pequeno",
+   "key": "avenida rio pequeno",
+   "name": "Avenida do Rio Pequeno",
+   "score": 1.0,
+   "n50": 38
+  },
+  {
+   "query": "Avenida Comendador Alberto Bonfiglioli",
+   "key": "avenida comendador alberto bonfiglioli",
+   "name": "Avenida Comendador Alberto Bonfiglioli",
+   "score": 1.0,
+   "n50": 22
+  },
+  {
+   "query": "Rua Corinto",
+   "key": "rua corinto",
+   "name": "Rua Corinto",
+   "score": 1.0,
+   "n50": 20
+  },
+  {
+   "query": "Rua Sousa Reis",
+   "key": "rua sousa reis",
+   "name": "Rua Sousa Reis",
+   "score": 1.0,
+   "n50": 3
+  },
+  {
+   "query": "Rua Iquiririm",
+   "key": "rua iquiririm",
+   "name": "Rua Iquiririm",
+   "score": 1.0,
+   "n50": 26
+  },
+  {
+   "query": "Rua Emmanuel Guedes",
+   "key": "rua emanuel guedes",
+   "name": "Rua Emmanuel Guedes",
+   "score": 1.0,
+   "n50": 8
+  },
+  {
+   "query": "Rua Martinho Claro",
+   "key": "rua martinho claro",
+   "name": "Rua Martinho Claro",
+   "score": 1.0,
+   "n50": 17
+  },
+  {
+   "query": "Rua Boturoca",
+   "key": "rua boturoca",
+   "name": "Rua Boturóca",
+   "score": 1.0,
+   "n50": 12
+  },
+  {
+   "query": "Rua Raul Saddi",
+   "key": "rua raul sadi",
+   "name": "Rua Raul Saddi",
+   "score": 1.0,
+   "n50": 3
+  },
+  {
+   "query": "Rua Doutor Ernani da Gama Corrêa",
+   "key": "rua doutor ernani gama corea",
+   "name": "Rua Doutor Ernani da Gama Correia",
+   "score": 1.0,
+   "n50": 22
+  },
+  {
+   "query": "Rua Desembargador Teodomiro Dias",
+   "key": "rua desembargador teodomiro dias",
+   "name": "Rua Desembargador Teodomiro Dias",
+   "score": 1.0,
+   "n50": 5
+  },
+  {
+   "query": "Rua Augusto Perroni",
+   "key": "rua augusto peroni",
+   "name": "Rua Augusto Perroni",
+   "score": 1.0,
+   "n50": 20
+  },
+  {
+   "query": "Rua Nicolau Pereira de Lima",
+   "key": "rua nicolau pereira lima",
+   "name": "Rua Nicolau Pereira Lima",
+   "score": 1.0,
+   "n50": 13
+  },
+  {
+   "query": "Rua José de Moraes Ferraz",
+   "key": "rua jose moraes feraz",
+   "name": "Rua José de Moraes Ferraz",
+   "score": 1.0,
+   "n50": 4
+  },
+  {
+   "query": "Rua Benjamim Mansur",
+   "key": "avenida benjamim mansur",
+   "name": "Avenida Benjamim Mansur",
+   "score": 1.0,
+   "n50": 27
+  }
+ ],
+ "places": [
+  {
+   "name": "Estação Butantã (Metrô)",
+   "ll": [
+    -46.708168,
+    -23.571913
+   ],
+   "src": "Nominatim/OSM: Estação Butantã, 427, Avenida Vital Brasil, Caxingui, Butant"
+  },
+  {
+   "name": "Praça Elis Regina",
+   "ll": [
+    -46.730235,
+    -23.576436
+   ],
+   "src": "Nominatim/OSM: Praça Elis Regina, Caxingui, Butantã, São Paulo, Região Sude"
+  },
+  {
+   "name": "Cidade Universitária (USP) — Reitoria",
+   "ll": [
+    -46.725789,
+    -23.558764
+   ],
+   "src": "Nominatim/OSM: Reitoria, 374, Rua da Reitoria, Butantã, São Paulo, Região S"
+  },
+  {
+   "name": "Escola Politécnica (USP)",
+   "ll": [
+    -46.723385,
+    -23.562241
+   ],
+   "src": "Nominatim/OSM: Avenida Professor Luciano Gualberto, Caxingui, Butantã, São "
+  },
+  {
+   "name": "Vila Gomes",
+   "ll": [
+    -46.73097,
+    -23.577591
+   ],
+   "src": "Nominatim/OSM: Rainha da Vila Gomes, 1, Avenida Professor Lucas de Assunção"
+  },
+  {
+   "name": "Jardim Bonfiglioli",
+   "ll": [
+    -46.749592,
+    -23.582849
+   ],
+   "src": "Nominatim/OSM: Condomínio Residencial Jardim Bonfiglioli, 1927, Avenida Eng"
+  },
+  {
+   "name": "Rio Pequeno",
+   "ll": [
+    -46.758655,
+    -23.570886
+   ],
+   "src": "Nominatim/OSM: Rio Pequeno, São Paulo, Região Sudeste, Brasil"
+  },
+  {
+   "name": "Vila Sônia",
+   "ll": [
+    -46.739294,
+    -23.598656
+   ],
+   "src": "Nominatim/OSM: Vila Sônia, São Paulo, Região Sudeste, Brasil"
+  },
+  {
+   "name": "Raposo Tavares (bairro)",
+   "ll": [
+    -46.780512,
+    -23.591709
+   ],
+   "src": "Nominatim/OSM: Raposo Tavares, São Paulo, Região Sudeste, Brasil"
+  },
+  {
+   "name": "Morumbi",
+   "ll": [
+    -46.706775,
+    -23.597429
+   ],
+   "src": "Nominatim/OSM: Morumbi, São Paulo, Região Sudeste, Brasil"
+  },
+  {
+   "name": "Conjunto Residencial Butantã",
+   "ll": [
+    -46.728962,
+    -23.576462
+   ],
+   "src": "Nominatim/OSM: Conjunto Residencial Butantã, Caxingui, Butantã, São Paulo, "
+  }
+ ]
+}

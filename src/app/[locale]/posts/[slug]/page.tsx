@@ -1,3 +1,4 @@
+import { localeUrl } from '@/lib/url'
 import { getPostBySlugWithHtml, getAllPosts, getAllCategories } from '@/lib/posts'
 import { Link } from '@/i18n/navigation'
 import { Metadata } from 'next'
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: PostPageProps): Promise<Metad
     return { title: 'Post não encontrado', description: 'Este post não foi encontrado.' }
   }
 
-  const url = `https://blog.laur.com.br/${locale}/posts/${slug}`
+  const url = localeUrl(locale, `/posts/${slug}`)
 
   return {
     title: post.title,
@@ -50,9 +51,9 @@ export async function generateMetadata({ params }: PostPageProps): Promise<Metad
     alternates: {
       canonical: url,
       languages: {
-        pt: `https://blog.laur.com.br/pt/posts/${slug}`,
-        en: `https://blog.laur.com.br/en/posts/${slug}`,
-        es: `https://blog.laur.com.br/es/posts/${slug}`,
+        pt: localeUrl('pt', `/posts/${slug}`),
+        en: localeUrl('en', `/posts/${slug}`),
+        es: localeUrl('es', `/posts/${slug}`),
       },
     },
   }
@@ -104,7 +105,7 @@ export default async function PostPage({ params }: PostPageProps) {
     },
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': `https://blog.laur.com.br/${locale}/posts/${slug}`,
+      '@id': localeUrl(locale, `/posts/${slug}`),
     },
     keywords: post.tags?.join(', '),
     inLanguage: locale,
@@ -195,6 +196,15 @@ export default async function PostPage({ params }: PostPageProps) {
                 priority
               />
             </div>
+          )}
+
+          {post.app && (
+            <a
+              href={post.app}
+              className="mb-10 flex items-center justify-center gap-2 rounded-xl bg-blue-600 px-6 py-4 text-base font-semibold text-white hover:bg-blue-700 transition-colors"
+            >
+              {post.appLabel ?? 'Abrir o sistema'} <ArrowRightIcon className="h-4 w-4" />
+            </a>
           )}
 
           {/* Article Content */}

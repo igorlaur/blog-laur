@@ -95,6 +95,9 @@ export default function Navigation({ categories = [] }: NavigationProps) {
             )}
           </div>
 
+          <a href="/crimemap" className="text-sm font-medium text-blue-600 hover:text-blue-800 transition-colors">
+            Mapa do crime
+          </a>
           <Link href="/sobre" className="text-sm text-gray-600 hover:text-gray-900 transition-colors">
             {t('about')}
           </Link>
@@ -159,6 +162,7 @@ export default function Navigation({ categories = [] }: NavigationProps) {
             </Link>
           ))}
           <div className="pt-2 border-t border-gray-100 mt-2 space-y-1">
+            <a href="/crimemap" className="block py-2 text-sm font-medium text-blue-600">Mapa do crime</a>
             <Link href="/sobre" className="block py-2 text-sm text-gray-600 hover:text-blue-600" onClick={() => setIsMobileOpen(false)}>
               {t('about')}
             </Link>

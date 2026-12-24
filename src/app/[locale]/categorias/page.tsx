@@ -1,3 +1,4 @@
+import { localeUrl } from '@/lib/url'
 import { Link } from '@/i18n/navigation'
 import { getAllPosts, getAllCategories } from '@/lib/posts'
 import { SearchIcon } from 'lucide-react'
@@ -12,7 +13,7 @@ export async function generateMetadata({ params }: CategoriasPageProps): Promise
   const { locale } = await params
   const title = 'Categorias — Explore por Tema'
   const description = 'Explore todos os temas do Blog Laur: moradia, transporte, alimentação, vida estudantil e mais.'
-  const url = `https://blog.laur.com.br/${locale}/categorias`
+  const url = localeUrl(locale, `/categorias`)
 
   return {
     title,
@@ -21,9 +22,9 @@ export async function generateMetadata({ params }: CategoriasPageProps): Promise
     alternates: {
       canonical: url,
       languages: {
-        pt: 'https://blog.laur.com.br/pt/categorias',
-        en: 'https://blog.laur.com.br/en/categorias',
-        es: 'https://blog.laur.com.br/es/categorias',
+        pt: localeUrl('pt', '/categorias'),
+        en: localeUrl('en', '/categorias'),
+        es: localeUrl('es', '/categorias'),
       },
     },
   }

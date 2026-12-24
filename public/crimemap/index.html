@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<base href="/crimemap/">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mapa da Criminalidade em São Paulo — SP CrimeMap</title>
+<link rel="canonical" href="https://blog.laur.com.br/crimemap">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mapa da Criminalidade em São Paulo — SP CrimeMap">
+<meta property="og:description" content="Mapa interativo de roubos, furtos e outras ocorrências registradas em São Paulo por distrito, ano e tipo de crime, com dados abertos da SSP-SP.">
+<meta property="og:url" content="https://blog.laur.com.br/crimemap">
+<meta property="og:image" content="https://blog.laur.com.br/images/crimemap.jpg">
+<meta name="description" content="Mapa interativo de roubos, furtos e outras ocorrências registradas em São Paulo por distrito, ano e tipo de crime, com dados abertos da SSP-SP.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2713%27 fill=%27%237c3aed%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%275%27 fill=%27white%27/%3E%3C/svg%3E">
+<link href="css/app.css" rel="stylesheet">
+<style>.tabs{flex-wrap:wrap;padding-right:44px}@media(max-width:600px){#btnFull{display:none}}</style>
+</head>
+<body class="dark">
+<div id="map" aria-label="Mapa de ocorrências"></div>
+
+<header class="bar glass">
+  <button id="btnSide" class="ib" aria-label="Filtros">☰</button>
+  <div class="brand"><span class="logo">◉</span><div><b>SP CrimeMap</b><small>Inteligência geográfica e segurança urbana</small></div></div>
+  <div class="search">
+    <input id="q" type="search" placeholder="Buscar endereço, rua ou local em São Paulo…" autocomplete="off" aria-label="Buscar endereço">
+    <ul id="sug" class="sug" hidden></ul>
+  </div>
+  <div class="tools">
+    <a class="ib" href="/posts/mapa-criminalidade-sao-paulo" title="Artigo: como usar o mapa" aria-label="Artigo sobre o mapa" style="display:grid;place-items:center;text-decoration:none">📰</a>
+    <button id="btnLoc" class="ib" title="Minha localização" aria-label="Minha localização">⌖</button>
+    <button id="btnFull" class="ib" title="Tela cheia" aria-label="Tela cheia">⛶</button>
+    <div class="menu"><button id="btnExp" class="ib" title="Exportar" aria-label="Exportar">⇩</button>
+      <div id="expMenu" class="dd" hidden><button data-ex="png">Imagem do mapa (PNG)</button><button data-ex="csv">Tabela atual (CSV)</button><button data-ex="xlsx">Tabela atual (Excel)</button><button data-ex="chart">Gráfico histórico (PNG)</button><button data-ex="pdf">Relatório (PDF / imprimir)</button></div></div>
+    <button id="btnTheme" class="ib" title="Tema claro/escuro" aria-label="Tema">◐</button>
+    <button id="btnInfo" class="ib" title="Metodologia e fontes" aria-label="Metodologia">ⓘ</button>
+  </div>
+</header>
+
+<div class="views glass" role="tablist" aria-label="Modo de visualização">
+  <button data-mode="calor" class="on">🔥 Calor</button>
+  <button data-mode="pontos">📍 Pontos</button>
+  <button data-mode="s50">〰 Ruas 50 m</button>
+  <button data-mode="quadra">▭ Entre cruzamentos</button>
+  <button data-mode="dist">▦ Distritos</button>
+</div>
+<button id="btnBut" class="but">⬢ Butantã</button>
+<button id="btnSum" class="sum glass">Resumo</button>
+
+<aside id="side" class="side glass" aria-label="Filtros">
+  <section><h4>Perfil de segurança</h4><div id="profiles" class="chips"></div></section>
+  <section><h4>Tipos de crime <small id="catCount"></small></h4><div id="cats"></div></section>
+  <section><h4>Período</h4>
+    <select id="per" aria-label="Período">
+      <option value="7d">Últimos 7 dias</option><option value="30d">Últimos 30 dias</option><option value="90d">Últimos 90 dias</option>
+      <option value="6m">Últimos 6 meses</option><option value="12m" selected>Últimos 12 meses</option><option value="month">Mês específico…</option><option value="year">Ano específico…</option><option value="custom">Período personalizado…</option>
+    </select>
+    <div id="perExtra" class="row" hidden></div>
+    <label class="lbl">Comparar com</label>
+    <select id="cmp"><option value="prev">Período imediatamente anterior</option><option value="yoy">Mesmo período do ano anterior</option><option value="custom">Outro período (escolher datas)…</option></select>
+    <div id="cmpExtra" class="row" hidden></div>
+  </section>
+  <section><h4>Dias e horários</h4>
+    <div class="chips" id="dowc"></div>
+    <div class="chips" id="hrc" style="margin-top:6px"></div>
+  </section>
+  <section id="streetOpts" hidden><h4>Trechos de rua</h4>
+    <label class="lbl">Mostrar trechos com</label>
+    <select id="minc"><option value="1">1 ou mais registros</option><option value="2">2 ou mais</option><option value="3">3 ou mais</option><option value="4">4 ou mais</option><option value="7">7 ou mais</option><option value="10">10 ou mais</option></select>
+    <label class="chk"><input type="checkbox" id="norm"> Normalizar por 100 m de via</label>
+  </section>
+  <p class="note" id="dataNote"></p>
+</aside>
+
+<aside id="panel" class="panel glass" aria-label="Painel de análise">
+  <nav class="tabs" id="tabs">
+    <button data-t="res" class="on">Resumo</button><button data-t="evo">Evolução</button><button data-t="rank">Rankings</button><button data-t="cmpT">Comparar</button><button data-t="but">Butantã</button><button data-t="ia">Assistente</button><button data-t="met">Metodologia</button>
+  </nav>
+  <button id="btnPanelClose" class="ib x" aria-label="Fechar painel">✕</button>
+  <div id="tab-res" class="tab on"></div><div id="tab-evo" class="tab"></div><div id="tab-rank" class="tab"></div>
+  <div id="tab-cmpT" class="tab"></div><div id="tab-but" class="tab"></div><div id="tab-ia" class="tab"></div><div id="tab-met" class="tab"></div>
+</aside>
+
+<div id="legend" class="legend glass"></div>
+<div id="cover" class="cover glass" hidden></div>
+<div id="toast" class="toast" hidden></div>
+<div id="loading" class="loading"><div class="spin"></div><span id="loadMsg">Carregando dados oficiais…</span></div>
+
+<nav class="mnav glass" aria-label="Navegação">
+  <button data-go="map" class="on">🗺️<span>Mapa</span></button><button data-go="rank">🏆<span>Rankings</span></button><button data-go="cmpT">⚖️<span>Comparar</span></button><button data-go="side">⚙️<span>Filtros</span></button>
+</nav>
+
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="vendor/chart.umd.min.js"></script>
+<script src="vendor/xlsx.full.min.js"></script>
+<script src="js/core.js"></script>
+<script src="js/panels.js"></script>
+<script src="js/app.js"></script>
+<script src="js/draw.js"></script>
+<script src="js/renda.js"></script>
+<script src="js/emoji.js"></script>
+<script src="js/seguranca.js"></script>
+<script src="js/rankmap.js"></script>
+<script src="js/anos.js"></script>
+</body>
+</html>

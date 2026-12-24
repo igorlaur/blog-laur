@@ -3,13 +3,14 @@ import path from 'path'
 import matter from 'gray-matter'
 import readingTime from 'reading-time'
 import { remark } from 'remark'
+import remarkGfm from 'remark-gfm'
 import remarkHtml from 'remark-html'
 import { Post, PostMetadata, CategoryData, TagData, PostCategory } from '@/types/blog'
 
 const postsDirectory = path.join(process.cwd(), 'src/content/posts')
 
 async function markdownToHtml(markdown: string) {
-  const result = await remark().use(remarkHtml).process(markdown)
+  const result = await remark().use(remarkGfm).use(remarkHtml).process(markdown)
   return result.toString()
 }
 
@@ -111,7 +112,7 @@ export function getAllCategories(): CategoryData[] {
   return Object.entries(categoryCounts).map(([name, count]) => ({
   name: name as PostCategory,
     count,
-    slug: name.toLowerCase().replace(/\s+/g, '-'),
+    slug: name.toLowerCase().replace(/\s+/g, '-').normalize('NFD').replace(/[\u0300-\u036f]/g, ''),
     description: getCategoryDescription(name),
     icon: getCategoryIcon(name),
     color: getCategoryColor(name)

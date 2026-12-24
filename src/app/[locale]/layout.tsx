@@ -1,3 +1,4 @@
+import { localeUrl } from '@/lib/url'
 import { NextIntlClientProvider } from 'next-intl'
 import { getMessages } from 'next-intl/server'
 import { notFound } from 'next/navigation'
@@ -27,7 +28,7 @@ export async function generateMetadata({ params }: LocaleLayoutProps): Promise<M
     },
     alternates: {
       languages: Object.fromEntries(
-        routing.locales.map((l) => [l, `https://blog.laur.com.br/${l}`])
+        routing.locales.map((l) => [l, localeUrl(l)])
       ),
     },
   }

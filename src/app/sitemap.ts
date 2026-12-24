@@ -1,7 +1,7 @@
+import { localeUrl, SITE_URL } from '@/lib/url'
 import { MetadataRoute } from 'next'
 import { getAllPosts, getAllCategories } from '@/lib/posts'
 
-const BASE_URL = 'https://blog.laur.com.br'
 const LOCALES = ['pt', 'en', 'es']
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -12,13 +12,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages = ['', '/sobre', '/contato', '/categorias']
   const staticRoutes: MetadataRoute.Sitemap = LOCALES.flatMap((locale) =>
     staticPages.map((page) => ({
-      url: `${BASE_URL}/${locale}${page}`,
+      url: localeUrl(locale, `${page}`),
       lastModified: new Date(),
       changeFrequency: page === '' ? 'daily' : 'monthly',
       priority: page === '' ? 1.0 : 0.7,
       alternates: {
         languages: Object.fromEntries(
-          LOCALES.map((l) => [l, `${BASE_URL}/${l}${page}`])
+          LOCALES.map((l) => [l, localeUrl(l, `${page}`)])
         ),
       },
     }))
@@ -27,13 +27,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Posts por locale
   const postRoutes: MetadataRoute.Sitemap = LOCALES.flatMap((locale) =>
     posts.map((post) => ({
-      url: `${BASE_URL}/${locale}/posts/${post.slug}`,
+      url: localeUrl(locale, `/posts/${post.slug}`),
       lastModified: new Date(post.date),
       changeFrequency: 'weekly' as const,
       priority: post.featured ? 0.9 : 0.8,
       alternates: {
         languages: Object.fromEntries(
-          LOCALES.map((l) => [l, `${BASE_URL}/${l}/posts/${post.slug}`])
+          LOCALES.map((l) => [l, localeUrl(l, `/posts/${post.slug}`)])
         ),
       },
     }))
@@ -42,17 +42,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Categorias por locale
   const categoryRoutes: MetadataRoute.Sitemap = LOCALES.flatMap((locale) =>
     categories.map((category) => ({
-      url: `${BASE_URL}/${locale}/categoria/${category.slug}`,
+      url: localeUrl(locale, `/categoria/${category.slug}`),
       lastModified: new Date(),
       changeFrequency: 'weekly' as const,
       priority: 0.7,
       alternates: {
         languages: Object.fromEntries(
-          LOCALES.map((l) => [l, `${BASE_URL}/${l}/categoria/${category.slug}`])
+          LOCALES.map((l) => [l, localeUrl(l, `/categoria/${category.slug}`)])
         ),
       },
     }))
   )
 
-  return [...staticRoutes, ...postRoutes, ...categoryRoutes]
+  const appRoutes: MetadataRoute.Sitemap = [
+    { url: `${SITE_URL}/crimemap`, changeFrequency: 'monthly', priority: 0.9 },
+  ]
+
+  return [...appRoutes, ...staticRoutes, ...postRoutes, ...categoryRoutes]
 }

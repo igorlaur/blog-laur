@@ -1,3 +1,4 @@
+import { localeUrl } from '@/lib/url'
 import { getAllPosts, getFeaturedPosts, getAllCategories } from '@/lib/posts'
 import Navigation from '@/components/Navigation'
 import { Link } from '@/i18n/navigation'
@@ -18,13 +19,13 @@ export async function generateMetadata({ params }: HomePageProps): Promise<Metad
   return {
     title,
     description,
-    openGraph: { title, description, url: `https://blog.laur.com.br/${locale}`, type: 'website' },
+    openGraph: { title, description, url: localeUrl(locale), type: 'website' },
     alternates: {
-      canonical: `https://blog.laur.com.br/${locale}`,
+      canonical: localeUrl(locale),
       languages: {
-        pt: 'https://blog.laur.com.br/pt',
-        en: 'https://blog.laur.com.br/en',
-        es: 'https://blog.laur.com.br/es',
+        pt: localeUrl('pt'),
+        en: localeUrl('en'),
+        es: localeUrl('es'),
       },
     },
   }
