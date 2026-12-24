@@ -52,13 +52,13 @@ const change = (p) => `${p < 0 ? 'caíram' : 'subiram'} ${Math.abs(p).toFixed(0)
 
 const title = 'Criminalidade no Butantã: mapa de roubos e furtos em São Paulo'
 const description = `No distrito do Butantã, os roubos registrados ${change(robbery.p)} e os furtos ${change(theft.p)} entre 2022 e ${year} (${period}). Veja o mapa com dados da SSP-SP.`
-const image = 'https://blog.laur.com.br/images/criminalidade-butanta.jpg'
+const image = 'https://blog.laur.com.br/images/mapa-do-crime-butanta.jpg'
 
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebApplication',
   name: title,
-  alternateName: 'SP CrimeMap',
+  alternateName: 'SP Mapa do Crime',
   url,
   description,
   image,
@@ -124,5 +124,13 @@ replace(/<\/head>/, '<link href="css/butanta.css" rel="stylesheet">\n</head>')
 replace(/<\/body>/, `${card}\n<script src="js/butanta.js"></script>\n</body>`)
 
 fs.writeFileSync(indexPath, html)
+
+// Nome em português usado no blog (o endereço /crimemap continua o mesmo).
+for (const entry of fs.readdirSync(target, { recursive: true })) {
+  if (!/\.(html|js|css)$/.test(entry) || entry.startsWith('vendor')) continue
+  const file = path.join(target, entry)
+  const text = fs.readFileSync(file, 'utf8')
+  if (text.includes('SP CrimeMap')) fs.writeFileSync(file, text.replaceAll('SP CrimeMap', 'SP Mapa do Crime'))
+}
 console.log('SP CrimeMap copiado para public/crimemap')
 console.log(description)

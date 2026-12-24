@@ -1,4 +1,4 @@
-/* SP CrimeMap — painéis de análise (resumo, evolução, rankings, comparativos, Butantã, assistente, metodologia, exportação) */
+/* SP Mapa do Crime — painéis de análise (resumo, evolução, rankings, comparativos, Butantã, assistente, metodologia, exportação) */
 const P = { series: [], chart: null, evoMode: 'mensal', radius: 500, addrs: [], tab: 'res', table: null, rankSel: 'dist_top', rankCat: 'todos', cmpScope: 'rua', sort: 'cresc' };
 window.P = P;
 const NF = CM.fmt, MONTHS = CM.monthLabel;
@@ -312,5 +312,5 @@ function exportAs(k) {
   else if (k === 'pdf') { $('#panel').classList.remove('hide'); window.print(); }
   else { if (!P.table) { toast('Abra uma aba com tabela (Resumo, Rankings, Comparar ou Evolução).'); return; } const T = P.table, rows = [[T.title], [stamp], [], T.header, ...T.rows];
     if (k === 'csv') dlBlob('sp-crimemap-tabela.csv', new Blob(['\ufeff' + rows.map(r => r.map(c => '"' + String(c ?? '').replace(/"/g, '""') + '"').join(';')).join('\n')], { type: 'text/csv' }));
-    else { const wb = XLSX.utils.book_new(); XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(rows), 'SP CrimeMap'); XLSX.writeFile(wb, 'sp-crimemap-tabela.xlsx'); } }
+    else { const wb = XLSX.utils.book_new(); XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(rows), 'SP Mapa do Crime'); XLSX.writeFile(wb, 'sp-crimemap-tabela.xlsx'); } }
 }

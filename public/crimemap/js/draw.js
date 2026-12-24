@@ -1,4 +1,4 @@
-/* SP CrimeMap — desenho de área (polígono/círculo) com comparação por ano + aviso de início da série de dados.
+/* SP Mapa do Crime — desenho de área (polígono/círculo) com comparação por ano + aviso de início da série de dados.
    Tudo roda no navegador, com os mesmos blocos de pontos já carregados (nada é enviado a serviços externos). */
 (() => {
   const D = { tool: null, pts: [], ring: null, cursor: null, chart: null, mode: 'same', from: null, token: 0, res: null, hooked: false };

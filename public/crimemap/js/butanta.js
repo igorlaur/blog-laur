@@ -1,4 +1,4 @@
-// Camada do Blog Laur sobre o SP CrimeMap: nomes em português e distrito do Butantã como visão padrão.
+// Camada do Blog Laur sobre o SP Mapa do Crime: nomes em português e distrito do Butantã como visão padrão.
 (() => {
   const hadView = location.hash.length > 1
   let on = true

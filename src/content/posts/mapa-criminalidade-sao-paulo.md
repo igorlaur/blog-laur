@@ -7,12 +7,12 @@ tags: ["mapa da criminalidade", "mapa de roubos em São Paulo", "segurança no B
 author: "Blog Laur"
 featured: true
 trending: true
-image: "/images/criminalidade-butanta.jpg"
+image: "/images/mapa-do-crime-butanta.jpg"
 app: "/crimemap"
 appLabel: "Abrir o mapa da criminalidade"
 ---
 
-Antes de alugar uma kitnet, mudar de bairro ou escolher o caminho da volta para casa, muita gente quer saber **o que de fato é registrado naquela região**. O **SP CrimeMap** é um mapa interativo que responde a essa pergunta com dados abertos da Secretaria da Segurança Pública de São Paulo (SSP-SP), sem cadastro e sem custo.
+Antes de alugar uma kitnet, mudar de bairro ou escolher o caminho da volta para casa, muita gente quer saber **o que de fato é registrado naquela região**. O **SP Mapa do Crime** é um mapa interativo que responde a essa pergunta com dados abertos da Secretaria da Segurança Pública de São Paulo (SSP-SP), sem cadastro e sem custo.
 
 [Abrir o mapa](/crimemap)
 
@@ -71,6 +71,6 @@ Não. A versão atual vai até 31 de outubro de 2026.
 
 Não. Nenhum dado pessoal é publicado.
 
-### O SP CrimeMap é um site oficial?
+### O SP Mapa do Crime é um site oficial?
 
 Não. É um projeto independente do Blog Laur feito sobre dados públicos.

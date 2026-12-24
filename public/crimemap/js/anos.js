@@ -1,4 +1,4 @@
-/* SP CrimeMap — aba "Anos": compara vários anos lado a lado (gráficos + tabela).
+/* SP Mapa do Crime — aba "Anos": compara vários anos lado a lado (gráficos + tabela).
    Fonte: agg_dist.json (linhas [distrito, categoria, mês desde jan/2019, boletins]) e pop_dist.json (IBGE).
    Anos sem dado para a categoria escolhida ficam em branco (nunca zero): só 4 categorias existem antes de 2022. */
 (function () {

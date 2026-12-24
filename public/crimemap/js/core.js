@@ -1,4 +1,4 @@
-/* SP CrimeMap — núcleo de dados (sem UI). Tudo é calculado no navegador a partir dos arquivos oficiais processados. */
+/* SP Mapa do Crime — núcleo de dados (sem UI). Tudo é calculado no navegador a partir dos arquivos oficiais processados. */
 const CM = (() => {
   const BASE = Date.UTC(2019, 0, 1), DAY = 864e5;
   const dayOf = (y, m, d) => Math.round((Date.UTC(y, m, d) - BASE) / DAY);
