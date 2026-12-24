@@ -1,3 +1,4 @@
+import LogoBadge from '@/components/LogoBadge'
 import { localeUrl } from '@/lib/url'
 import { Link } from '@/i18n/navigation'
 import { getAllPosts, getAllCategories } from '@/lib/posts'
@@ -55,9 +56,7 @@ export default async function CategoriasPage() {
         <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16">
             <Link href="/" className="flex items-center space-x-3">
-              <div className="bg-gradient-to-r from-blue-600 to-purple-600 rounded-xl p-2">
-                <span className="text-white font-bold text-xl">🎓</span>
-              </div>
+              <LogoBadge />
               <div>
                 <span className="text-xl font-bold text-slate-800">Blog Laur</span>
               </div>

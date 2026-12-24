@@ -1,5 +1,6 @@
 'use client'
 
+import LogoBadge from '@/components/LogoBadge'
 import { useState, useEffect } from 'react'
 import { ChevronDownIcon, MenuIcon, XIcon } from 'lucide-react'
 import { Link, useRouter, usePathname } from '@/i18n/navigation'
@@ -53,9 +54,7 @@ export default function Navigation({ categories = [] }: NavigationProps) {
       <nav className="max-w-6xl mx-auto px-4 sm:px-6 h-[60px] flex items-center justify-between gap-6">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2.5 flex-shrink-0">
-          <div className="w-7 h-7 bg-blue-600 rounded-md flex items-center justify-center">
-            <span className="text-white font-bold text-[11px] tracking-tight">BL</span>
-          </div>
+          <LogoBadge />
           <span className="font-bold text-gray-900 text-base">Blog Laur</span>
           <span className="hidden sm:block text-gray-300 text-sm select-none">|</span>
           <span className="hidden sm:block text-gray-400 text-xs">Butantã, SP</span>

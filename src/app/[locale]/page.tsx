@@ -1,3 +1,4 @@
+import LogoBadge from '@/components/LogoBadge'
 import { localeUrl } from '@/lib/url'
 import { getAllPosts, getFeaturedPosts, getAllCategories } from '@/lib/posts'
 import Navigation from '@/components/Navigation'
@@ -249,9 +250,7 @@ export default async function HomePage() {
           <div className="grid sm:grid-cols-3 gap-8 mb-10">
             <div>
               <div className="flex items-center gap-2 mb-3">
-                <div className="w-7 h-7 bg-blue-600 rounded-md flex items-center justify-center">
-                  <span className="text-white font-bold text-[11px]">BL</span>
-                </div>
+                <LogoBadge />
                 <span className="font-bold text-white">Blog Laur</span>
               </div>
               <p className="text-sm text-gray-400 leading-relaxed">{t('footerTagline')}</p>
