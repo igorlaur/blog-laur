@@ -250,7 +250,7 @@ export default async function HomePage() {
           <div className="grid sm:grid-cols-3 gap-8 mb-10">
             <div>
               <div className="flex items-center gap-2 mb-3">
-                <LogoBadge />
+                <LogoBadge dark />
                 <span className="font-bold text-white">Blog Laur</span>
               </div>
               <p className="text-sm text-gray-400 leading-relaxed">{t('footerTagline')}</p>

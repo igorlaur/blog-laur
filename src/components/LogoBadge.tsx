@@ -1,10 +1,15 @@
 import Image from 'next/image'
 
-// O logotipo tem letras brancas, por isso vai sobre fundo escuro.
-export default function LogoBadge() {
+// PNG transparente; as partes brancas do original foram pintadas de azul-marinho para fundo claro.
+export default function LogoBadge({ dark = false }: { dark?: boolean }) {
   return (
-    <span className="flex h-12 w-14 flex-shrink-0 items-center justify-center rounded-lg bg-slate-900 p-1">
-      <Image src="/images/logo-laur.png" alt="Laur Kitnets" width={52} height={44} />
-    </span>
+    <Image
+      src={dark ? '/images/logo-laur-escuro.png' : '/images/logo-laur.png'}
+      alt="Laur Kitnets"
+      width={58}
+      height={48}
+      className="flex-shrink-0"
+      unoptimized
+    />
   )
 }

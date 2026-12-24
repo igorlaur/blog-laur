@@ -4,19 +4,26 @@
 <meta charset="utf-8">
 <base href="/crimemap/">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Mapa da Criminalidade em São Paulo — SP CrimeMap</title>
+<title>Criminalidade no Butantã: mapa de roubos e furtos em São Paulo</title>
 <link rel="canonical" href="https://blog.laur.com.br/crimemap">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="geo.region" content="BR-SP">
+<meta name="geo.placename" content="Butantã, São Paulo">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Mapa da Criminalidade em São Paulo — SP CrimeMap">
-<meta property="og:description" content="Mapa interativo de roubos, furtos e outras ocorrências registradas em São Paulo por distrito, ano e tipo de crime, com dados abertos da SSP-SP.">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Blog Laur">
+<meta property="og:title" content="Criminalidade no Butantã: mapa de roubos e furtos em São Paulo">
+<meta property="og:description" content="No distrito do Butantã, os roubos registrados caíram 53% e os furtos subiram 36% entre 2022 e 2026 (janeiro a outubro). Veja o mapa com dados da SSP-SP.">
 <meta property="og:url" content="https://blog.laur.com.br/crimemap">
-<meta property="og:image" content="https://blog.laur.com.br/images/crimemap.jpg">
-<meta name="description" content="Mapa interativo de roubos, furtos e outras ocorrências registradas em São Paulo por distrito, ano e tipo de crime, com dados abertos da SSP-SP.">
+<meta property="og:image" content="https://blog.laur.com.br/images/criminalidade-butanta.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Criminalidade no Butantã: mapa de roubos e furtos em São Paulo","alternateName":"SP CrimeMap","url":"https://blog.laur.com.br/crimemap","description":"No distrito do Butantã, os roubos registrados caíram 53% e os furtos subiram 36% entre 2022 e 2026 (janeiro a outubro). Veja o mapa com dados da SSP-SP.","image":"https://blog.laur.com.br/images/criminalidade-butanta.jpg","inLanguage":"pt-BR","applicationCategory":"ReferenceApplication","operatingSystem":"Web","isAccessibleForFree":true,"dateModified":"2026-12-21","publisher":{"@type":"Organization","name":"Blog Laur","url":"https://blog.laur.com.br"},"spatialCoverage":{"@type":"Place","name":"Butantã, São Paulo, SP, Brasil"},"isBasedOn":"https://www.ssp.sp.gov.br/estatistica/consultas"}</script>
+<meta name="description" content="No distrito do Butantã, os roubos registrados caíram 53% e os furtos subiram 36% entre 2022 e 2026 (janeiro a outubro). Veja o mapa com dados da SSP-SP.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2713%27 fill=%27%237c3aed%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%275%27 fill=%27white%27/%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.ico">
 <link href="css/app.css" rel="stylesheet">
-<style>.tabs{flex-wrap:wrap;padding-right:44px}@media(max-width:600px){#btnFull{display:none}}</style>
+<link href="css/butanta.css" rel="stylesheet">
 </head>
 <body class="dark">
 <div id="map" aria-label="Mapa de ocorrências"></div>
@@ -104,5 +111,16 @@
 <script src="js/seguranca.js"></script>
 <script src="js/rankmap.js"></script>
 <script src="js/anos.js"></script>
+<section id="btCard" class="bt-card" aria-label="Criminalidade no Butantã">
+  <button id="btClose" aria-label="Recolher quadro">✕</button>
+  <button id="btOpen">Ver números do Butantã</button>
+  <h1>Criminalidade no distrito do Butantã</h1>
+  <p>Boletins de ocorrência de janeiro a outubro: 2026 comparado com 2022.</p>
+  <dl><div><dt>Roubos</dt><dd class="down">▼ 52,7%</dd><small>1.331 → 629</small></div><div><dt>Furtos</dt><dd class="up">▲ 36,4%</dd><small>1.414 → 1.929</small></div><div><dt>Todos os registros</dt><dd class="down">▼ 4,1%</dd><small>2.947 → 2.825</small></div></dl>
+  <p>Roubo de veículo: de 109 em 2019 para 23 em 2026 (▼ 78,9%).</p>
+  <small>Menos boletins não significa mais segurança. A SSP trocou o sistema de registro entre 2022 e 2023.</small>
+  <div class="bt-actions"><button id="btCity">Ver a cidade toda</button><a href="/posts/mapa-criminalidade-sao-paulo">Ler a análise completa</a></div>
+</section>
+<script src="js/butanta.js"></script>
 </body>
 </html>

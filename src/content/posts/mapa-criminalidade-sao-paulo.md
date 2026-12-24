@@ -1,13 +1,13 @@
 ---
-title: "Mapa da criminalidade em São Paulo: consulte roubos e furtos por distrito e ano"
-description: "Mapa interativo e gratuito com dados abertos da SSP-SP: veja roubos e furtos por distrito, compare anos e entenda o que os números do Butantã mostram."
+title: "Criminalidade no Butantã: roubos caíram 53%, mas furtos subiram 36%"
+description: "Mapa gratuito com dados da SSP-SP mostra a criminalidade no distrito do Butantã: roubos em queda, furtos em alta. Compare anos, ruas e distritos de São Paulo."
 date: "2026-12-23"
 category: "Segurança"
 tags: ["mapa da criminalidade", "mapa de roubos em São Paulo", "segurança no Butantã", "SSP-SP", "furto de celular", "roubo de veículo"]
 author: "Blog Laur"
 featured: true
 trending: true
-image: "/images/crimemap.jpg"
+image: "/images/criminalidade-butanta.jpg"
 app: "/crimemap"
 appLabel: "Abrir o mapa da criminalidade"
 ---
@@ -15,6 +15,18 @@ appLabel: "Abrir o mapa da criminalidade"
 Antes de alugar uma kitnet, mudar de bairro ou escolher o caminho da volta para casa, muita gente quer saber **o que de fato é registrado naquela região**. O **SP CrimeMap** é um mapa interativo que responde a essa pergunta com dados abertos da Secretaria da Segurança Pública de São Paulo (SSP-SP), sem cadastro e sem custo.
 
 [Abrir o mapa](/crimemap)
+
+## Quanto a criminalidade mudou no Butantã
+
+Somando todos os tipos de boletim no **distrito do Butantã**, de janeiro a outubro:
+
+| Boletins (jan–out) | 2022 | 2026 | Variação |
+|---|---|---|---|
+| Roubos | 1.331 | 629 | −52,7% |
+| Furtos | 1.414 | 1.929 | +36,4% |
+| Todos os registros | 2.947 | 2.825 | −4,1% |
+
+Ou seja: os roubos caíram pela metade, mas o total diminuiu pouco, porque os furtos cresceram. Essa soma não inclui a base específica de celulares (ela se sobrepõe a roubos e furtos) nem crimes sexuais.
 
 ## O que dá para fazer no mapa
 
@@ -49,7 +61,7 @@ No **distrito do Butantã**, no mesmo intervalo de janeiro a outubro:
 | Roubo de veículo | 109 | 142 | 23 | −78,9% |
 | Furto de veículo | 139 | 142 | 200 | +43,9% |
 
-Para quem mora ou pretende morar na região, o ponto de atenção está no furto: **veículo estacionado na rua e celular à mostra** são os dois registros que cresceram.
+Para quem mora ou pretende morar na região, o ponto de atenção está no furto: **veículo estacionado na rua e celular à mostra** aparecem entre os registros que cresceram.
 
 ## Como consultar o seu endereço
 
