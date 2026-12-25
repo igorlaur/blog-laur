@@ -8,7 +8,9 @@ author: "Blog Laur"
 readingTime: "5 min"
 featured: true
 trending: false
-image: "/images/vida-estudantil/diferenca-kitnet/kitnet-butanta-grande-cozinha.jpg"
+image: "/images/fotos/butanta-rua-vila-indiana.jpg"
+imageCredit: "Foto: TiagoLubiana / Wikimedia Commons (CC0)"
+imageCreditUrl: "https://commons.wikimedia.org/wiki/File:Pra%C3%A7a_Santo_Epif%C3%A2nio_-_Vila_Indiana_-_2023.jpg"
 slug: "custo-de-vida-butanta-2026"
 ---
 
@@ -19,6 +21,9 @@ Uma das primeiras perguntas de quem considera se mudar para o Butantã é: "Quan
 Separamos os custos por categoria para você ter uma visão clara do que esperar.
 
 ## Moradia: o maior peso no orçamento
+
+![Cozinha de uma kitnet com fogão, pia, geladeira e mesa pequena](/images/vida-estudantil/diferenca-kitnet/kitnet-butanta-grande-cozinha.jpg)
+*Exemplo de cozinha de kitnet.*
 
 O aluguel é, de longe, o gasto mais significativo. Aqui está o cenário em abril de 2026:
 
