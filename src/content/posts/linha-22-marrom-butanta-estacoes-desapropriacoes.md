@@ -1,5 +1,6 @@
 ---
 title: "Linha 22-Marrom no Butantã: estações e desapropriações"
+seoTitle: "Linha 22-Marrom no Butantã: estações e desapropriações"
 description: "Veja as 19 estações previstas da Linha 22-Marrom, o que pode mudar no Butantã, onde há áreas para desapropriação e quais são os prazos."
 date: "2026-12-24"
 category: "Transporte"

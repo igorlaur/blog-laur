@@ -1,4 +1,4 @@
-import { localeUrl } from '@/lib/url'
+import { localeUrl, OG_IMAGES } from '@/lib/url'
 import { notFound } from 'next/navigation'
 import { getPostsByCategory, getAllCategories } from '@/lib/posts'
 import CategoryPostsClient from '@/components/CategoryPostsClient'
@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: CategoryPageProps): Promise<M
   return {
     title,
     description,
-    openGraph: { title, description, url, type: 'website' },
+    openGraph: { title, description, url, type: 'website', images: OG_IMAGES },
     alternates: {
       canonical: url,
       languages: {

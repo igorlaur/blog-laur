@@ -1,6 +1,7 @@
 export interface PostMetadata {
   app?: string
   appLabel?: string
+  seoTitle?: string
   title: string
   description: string
   date: string

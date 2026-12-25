@@ -1,5 +1,5 @@
 import LogoBadge from '@/components/LogoBadge'
-import { localeUrl } from '@/lib/url'
+import { localeUrl, OG_IMAGES } from '@/lib/url'
 import { Link } from '@/i18n/navigation'
 import { Metadata } from 'next'
 import { 
@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: SobrePageProps): Promise<Meta
   return {
     title,
     description,
-    openGraph: { title, description, url, type: 'website' },
+    openGraph: { title, description, url, type: 'website', images: OG_IMAGES },
     alternates: {
       canonical: url,
       languages: {

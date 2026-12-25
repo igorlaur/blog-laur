@@ -1,4 +1,4 @@
-import { localeUrl } from '@/lib/url'
+import { localeUrl, SITE_URL } from '@/lib/url'
 import { getPostBySlugWithHtml, getAllPosts, getAllCategories } from '@/lib/posts'
 import { Link } from '@/i18n/navigation'
 import { Metadata } from 'next'
@@ -23,10 +23,12 @@ export async function generateMetadata({ params }: PostPageProps): Promise<Metad
     return { title: 'Post não encontrado', description: 'Este post não foi encontrado.' }
   }
 
-  const url = localeUrl(locale, `/posts/${slug}`)
+  // Os artigos só existem em português: /en e /es apontam o canônico para a versão pt.
+  const url = localeUrl('pt', `/posts/${slug}`)
 
   return {
-    title: post.title,
+    // seoTitle substitui o título da aba, sem o sufixo. Não mudar o de artigos já ranqueados.
+    title: post.seoTitle ? { absolute: post.seoTitle } : post.title,
     description: post.description,
     keywords: post.tags?.join(', '),
     authors: [{ name: post.author }],
@@ -48,14 +50,7 @@ export async function generateMetadata({ params }: PostPageProps): Promise<Metad
       description: post.description,
       images: post.image ? [post.image] : undefined,
     },
-    alternates: {
-      canonical: url,
-      languages: {
-        pt: localeUrl('pt', `/posts/${slug}`),
-        en: localeUrl('en', `/posts/${slug}`),
-        es: localeUrl('es', `/posts/${slug}`),
-      },
-    },
+    alternates: { canonical: url },
   }
 }
 
@@ -78,7 +73,7 @@ const categoryColors: Record<string, string> = {
 }
 
 export default async function PostPage({ params }: PostPageProps) {
-  const { slug, locale } = await params
+  const { slug } = await params
   const post = await getPostBySlugWithHtml(slug)
   const t = await getTranslations('post')
   const categories = getAllCategories()
@@ -90,7 +85,7 @@ export default async function PostPage({ params }: PostPageProps) {
     '@type': 'BlogPosting',
     headline: post.title,
     description: post.description,
-    image: post.image || undefined,
+    image: post.image ? new URL(post.image, SITE_URL).href : undefined,
     datePublished: post.date,
     dateModified: post.date,
     author: {
@@ -105,10 +100,10 @@ export default async function PostPage({ params }: PostPageProps) {
     },
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': localeUrl(locale, `/posts/${slug}`),
+      '@id': localeUrl('pt', `/posts/${slug}`),
     },
     keywords: post.tags?.join(', '),
-    inLanguage: locale,
+    inLanguage: 'pt-BR',
     about: {
       '@type': 'Place',
       name: 'Butantã, São Paulo',

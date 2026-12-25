@@ -10,6 +10,7 @@ export default function LogoBadge({ dark = false }: { dark?: boolean }) {
       height={48}
       className="flex-shrink-0"
       unoptimized
+      loading={dark ? 'lazy' : 'eager'}
     />
   )
 }

@@ -1,5 +1,5 @@
 import LogoBadge from '@/components/LogoBadge'
-import { localeUrl } from '@/lib/url'
+import { localeUrl, OG_IMAGES } from '@/lib/url'
 import { getAllPosts, getFeaturedPosts, getAllCategories } from '@/lib/posts'
 import Navigation from '@/components/Navigation'
 import { Link } from '@/i18n/navigation'
@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: HomePageProps): Promise<Metad
   return {
     title,
     description,
-    openGraph: { title, description, url: localeUrl(locale), type: 'website' },
+    openGraph: { title, description, url: localeUrl(locale), type: 'website', images: OG_IMAGES },
     alternates: {
       canonical: localeUrl(locale),
       languages: {

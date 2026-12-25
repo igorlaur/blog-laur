@@ -24,20 +24,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }))
   )
 
-  // Posts por locale
-  const postRoutes: MetadataRoute.Sitemap = LOCALES.flatMap((locale) =>
-    posts.map((post) => ({
-      url: localeUrl(locale, `/posts/${post.slug}`),
-      lastModified: new Date(post.date),
-      changeFrequency: 'weekly' as const,
-      priority: post.featured ? 0.9 : 0.8,
-      alternates: {
-        languages: Object.fromEntries(
-          LOCALES.map((l) => [l, localeUrl(l, `/posts/${post.slug}`)])
-        ),
-      },
-    }))
-  )
+  // Posts: só em português
+  const postRoutes: MetadataRoute.Sitemap = posts.map((post) => ({
+    url: localeUrl('pt', `/posts/${post.slug}`),
+    lastModified: new Date(post.date),
+    changeFrequency: 'weekly' as const,
+    priority: post.featured ? 0.9 : 0.8,
+  }))
 
   // Categorias por locale
   const categoryRoutes: MetadataRoute.Sitemap = LOCALES.flatMap((locale) =>

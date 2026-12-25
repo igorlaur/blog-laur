@@ -1,5 +1,6 @@
 ---
 title: "Criminalidade no Butantã: como os registros mudaram de 2022 a 2026"
+seoTitle: "Criminalidade no Butantã: dados de 2022 a 2026"
 description: "O total de boletins no distrito do Butantã caiu 4,1% entre 2022 e 2026. Veja a criminalidade geral ano a ano, com dados da SSP-SP, e consulte o mapa."
 date: "2026-12-23"
 category: "Segurança"

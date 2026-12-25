@@ -50,7 +50,7 @@ const carNow = count(year, (id) => id === 'roubo_veiculo')
 const period = `janeiro a ${months[month - 1]}`
 const change = (p) => `${p < 0 ? 'caíram' : 'subiram'} ${Math.abs(p).toFixed(0)}%`
 
-const title = 'Criminalidade no Butantã: mapa de roubos e furtos em São Paulo'
+const title = 'Criminalidade no Butantã: mapa de roubos e furtos'
 const description = `No distrito do Butantã, os roubos registrados ${change(robbery.p)} e os furtos ${change(theft.p)} entre 2022 e ${year} (${period}). Veja o mapa com dados da SSP-SP.`
 const image = 'https://blog.laur.com.br/images/mapa-do-crime-butanta.jpg'
 
