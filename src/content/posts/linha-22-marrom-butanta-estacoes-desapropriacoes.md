@@ -17,6 +17,9 @@ As informações deste artigo vêm de reportagens publicadas em 2026 sobre os es
 
 ## O que pode melhorar para quem mora no Butantã
 
+![Entrada da estação Butantã do metrô, na Linha 4-Amarela](/images/fotos/estacao-butanta-entrada.jpg)
+*Estação Butantã, da Linha 4-Amarela, já em operação. Foto: Geogast, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Butant%C3%A3_%E2%80%A2_edif%C3%ADcio_principal.jpg) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0)).*
+
 O que se espera do projeto, caso seja executado como previsto:
 
 - **USP e Hospital Universitário com metrô por perto.** Há estações previstas na Praça do Relógio e no Hospital Universitário, o que interessa a estudantes, funcionários e pacientes.

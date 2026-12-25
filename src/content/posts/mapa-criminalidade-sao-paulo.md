@@ -19,6 +19,9 @@ Antes de alugar uma kitnet, mudar de bairro ou escolher o caminho da volta para 
 
 ## A criminalidade geral no Butantã
 
+![Quadro do SP Mapa do Crime com a variação de roubos, furtos e total de registros no Butantã](/images/fotos/mapa-do-crime-numeros-butanta.jpg)
+*Resumo do distrito no [SP Mapa do Crime](/crimemap).*
+
 Somando todos os tipos de boletim no **distrito do Butantã**, sempre de janeiro a outubro:
 
 | Ano | Boletins | Variação sobre o ano anterior |

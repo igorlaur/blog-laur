@@ -8,7 +8,9 @@ author: "Blog Laur"
 readingTime: "5 min"
 featured: true
 trending: true
-image: "https://images.unsplash.com/photo-1545262810-a621be68d82e?w=800&q=80"
+image: "/images/fotos/raposo-tavares-rodovia.jpg"
+imageCredit: "Foto: Mateus Hidalgo / Wikimedia Commons (CC BY-SA 2.5 br)"
+imageCreditUrl: "https://commons.wikimedia.org/wiki/File:Rodovia_Raposo_Tavares.jpg"
 slug: "nova-raposo-obra-mudancas-butanta"
 ---
 
@@ -19,6 +21,9 @@ Quem circula pela zona oeste de São Paulo já convive com as obras da Nova Rapo
 Para quem mora no Butantã, as mudanças vão bem além de uma rodovia mais larga.
 
 ## O que é o projeto Nova Raposo
+
+![Placa verde da Rodovia Raposo Tavares, a SP-270](/images/fotos/raposo-tavares-placa-sp270.jpg)
+*Sinalização da Rodovia Raposo Tavares (SP-270). Foto: José Reynaldo da Fonseca, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Raposo_Tavares_SP-270_-_021206_REFON.jpg) ([CC BY 2.5](https://creativecommons.org/licenses/by/2.5)).*
 
 A modernização da Rodovia Raposo Tavares é uma das maiores obras viárias em andamento na capital paulista. O projeto envolve mudanças estruturais em um dos trechos mais congestionados da cidade e inclui:
 
@@ -55,7 +60,7 @@ Os bairros que mais devem sentir esse efeito:
 - Vila Indiana
 - Partes do Jaguaré
 
-Para quem está pensando em se estabelecer na região, o momento é stratégico. Os imóveis ainda não precificaram completamente o impacto da obra finalizada. Quando as últimas etapas forem entregues, é esperado um novo ajuste de preços — como aconteceu em outros bairros que receberam grandes obras viárias em São Paulo.
+Para quem está pensando em se estabelecer na região, o momento é estratégico. Os imóveis ainda não precificaram completamente o impacto da obra finalizada. Quando as últimas etapas forem entregues, é esperado um novo ajuste de preços — como aconteceu em outros bairros que receberam grandes obras viárias em São Paulo.
 
 ## O lado chato (porque tem)
 

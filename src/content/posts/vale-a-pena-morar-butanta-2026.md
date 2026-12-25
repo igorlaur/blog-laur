@@ -8,7 +8,9 @@ author: "Blog Laur"
 readingTime: "5 min"
 featured: true
 trending: true
-image: "https://images.unsplash.com/photo-1517732306149-e8f829eb588a?w=800&q=80"
+image: "/images/fotos/butantan-vista-do-campus-usp.jpg"
+imageCredit: "Foto: TiagoLubiana / Wikimedia Commons (CC0)"
+imageCreditUrl: "https://commons.wikimedia.org/wiki/File:Campus_da_USP,_Julho_de_2024.jpg"
 slug: "vale-a-pena-morar-butanta-2026"
 ---
 
@@ -19,6 +21,9 @@ A pergunta é simples. A resposta nem tanto. O Butantã está em um momento de t
 Mas isso é suficiente para dizer que vale a pena? Vamos analisar com honestidade, listando tanto os pontos fortes quanto o que ainda precisa melhorar.
 
 ## O que o Butantã tem a seu favor
+
+![Gramado e árvores na Cidade Universitária da USP](/images/fotos/usp-area-verde.jpg)
+*Área verde da Cidade Universitária. Foto: Photograph by Mike Peel (www.mikepeel.net)., [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:At_Cidade_Universit%C3%A1ria_Armando_de_Salles_Oliveira_2023_026.jpg) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)).*
 
 Não faltam motivos concretos para considerar o bairro:
 

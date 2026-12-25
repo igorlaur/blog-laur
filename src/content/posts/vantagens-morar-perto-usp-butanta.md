@@ -8,7 +8,9 @@ author: "Blog Laur"
 readingTime: "5 min"
 featured: false
 trending: false
-image: "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=800&q=80"
+image: "/images/fotos/usp-praca-do-relogio.jpg"
+imageCredit: "Foto: Rafael Vianna Croffi from São Paulo, Brazil / Wikimedia Commons (CC BY 2.0)"
+imageCreditUrl: "https://commons.wikimedia.org/wiki/File:P%C3%B4r_do_sol_na_Pra%C3%A7a_do_Rel%C3%B3gio_-_USP_(9004110388).jpg"
 slug: "vantagens-morar-perto-usp-butanta"
 ---
 
@@ -65,6 +67,9 @@ Quando você mora no Butantã, seu círculo de contatos se amplia sem esforço. 
 Esse tipo de networking orgânico é difícil de reproduzir em outros contextos. Diferente de eventos formais onde todo mundo distribui cartão de visita, aqui as conexões surgem de forma natural — e muitas vezes são mais duradouras.
 
 ## 5. Qualidade de vida que surpreende
+
+![Avenida arborizada com ciclofaixa dentro da Cidade Universitária da USP](/images/fotos/usp-avenida-mello-moraes.jpg)
+*Avenida Professor Mello Moraes, na Cidade Universitária. Foto: Fronteira, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Avenida_Professor_Mello_Moraes,_Cidade_Universit%C3%A1ria_Armando_de_Salles_Oliveira,_USP,_S%C3%A3o_Paulo,_dezembro_de_2024_(1).jpg) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)).*
 
 A USP abriga uma das maiores áreas verdes urbanas de São Paulo — são mais de 7 milhões de metros quadrados. Morar ao lado significa:
 

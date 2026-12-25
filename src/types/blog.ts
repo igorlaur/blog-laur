@@ -15,6 +15,8 @@ export interface PostMetadata {
   difficulty?: 'Iniciante' | 'Intermediário' | 'Avançado'
   estimatedTime?: string
   image?: string
+  imageCredit?: string
+  imageCreditUrl?: string
   slug: string
 }
 

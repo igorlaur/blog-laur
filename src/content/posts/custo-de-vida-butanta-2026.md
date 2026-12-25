@@ -8,7 +8,7 @@ author: "Blog Laur"
 readingTime: "5 min"
 featured: true
 trending: false
-image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&q=80"
+image: "/images/vida-estudantil/diferenca-kitnet/kitnet-butanta-grande-cozinha.jpg"
 slug: "custo-de-vida-butanta-2026"
 ---
 
@@ -48,6 +48,9 @@ Para estudantes, o bandejão da USP oferece refeições por R$ 2 (com RU). Mesmo
 Se você cozinha em casa, os mercados do Butantã têm preços razoáveis. O Mercado Livre e o Supermercado Dia na região costumam ter as melhores ofertas para compras do dia a dia.
 
 ## Transporte: o metrô faz toda a diferença
+
+![Entrada da estação Butantã do metrô, da Linha 4-Amarela](/images/fotos/estacao-butanta-entrada.jpg)
+*Estação Butantã, da Linha 4-Amarela. Foto: Geogast, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Butant%C3%A3_%E2%80%A2_edif%C3%ADcio_principal.jpg) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0)).*
 
 - **Bilhete Único mensal (ônibus + metrô):** R$ 230
 - **Uber/99 (corrida dentro do bairro):** R$ 12 – R$ 18

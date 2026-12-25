@@ -45,6 +45,9 @@ Para estudantes que estão entrando na USP e moram longe, a visita virtual pode 
 
 ## Dados que antes só corretores tinham
 
+![Tela do SP Mapa do Crime com o distrito do Butantã destacado no mapa de calor](/images/fotos/mapa-do-crime-tela.jpg)
+*Dados públicos sobre segurança também ajudam na escolha: o [SP Mapa do Crime](/crimemap) mostra os boletins de ocorrência do Butantã.*
+
 Uma mudança menos visível, mas igualmente poderosa: o acesso público a dados do mercado imobiliário. Hoje, qualquer pessoa pode consultar:
 
 - Índices de aluguel por bairro, rua e tipo de imóvel

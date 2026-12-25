@@ -1,0 +1,49 @@
+{
+  "custo-de-vida-butanta-2026": {
+    "/images/vida-estudantil/diferenca-kitnet/kitnet-butanta-grande-cozinha.jpg": "Cozinha de kitnet; moradia é o maior custo tratado no artigo",
+    "/images/fotos/estacao-butanta-entrada.jpg": "Entrada da estação Butantã; seção de transporte"
+  },
+  "linha-22-marrom-butanta-estacoes-desapropriacoes": {
+    "/images/linha-22-marrom-butanta.png": "Esquema da Linha 22-Marrom, assunto do artigo",
+    "/images/fotos/estacao-butanta-entrada.jpg": "Estação Butantã atual, legendada como Linha 4-Amarela"
+  },
+  "mapa-criminalidade-sao-paulo": {
+    "/images/mapa-do-crime-butanta.jpg": "Tela do mapa do crime no Butantã",
+    "/images/fotos/mapa-do-crime-numeros-butanta.jpg": "Quadro com os números do distrito citados no texto"
+  },
+  "morar-sozinho-ou-dividir-apartamento-butanta": {
+    "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&q=80": "Interior de apartamento pequeno (foto genérica)",
+    "/images/vida-estudantil/diferenca-kitnet/kitnet-butanta-grande-cozinha.jpg": "Kitnet para uma pessoa; seção morar sozinho"
+  },
+  "nova-raposo-obra-mudancas-butanta": {
+    "/images/fotos/raposo-tavares-rodovia.jpg": "Rodovia Raposo Tavares em 2007 (não mostra a obra nem identifica o trecho do Butantã)",
+    "/images/fotos/raposo-tavares-placa-sp270.jpg": "Placa da SP-270, a rodovia do projeto"
+  },
+  "qual-a-diferenca-entre-kitnets-studio-jk-loft-flat-republica-e-apartamento": {
+    "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&q=80": "Sala de moradia compacta",
+    "/images/vida-estudantil/diferenca-kitnet/kitnet.jpg": "Ambiente único com cozinha integrada; seção Kitnet",
+    "/images/vida-estudantil/diferenca-kitnet/studio.jpg": "Cama, sala e cozinha no mesmo espaço; seção Studio",
+    "/images/vida-estudantil/diferenca-kitnet/flat.jpg": "Sala mobiliada de alto padrão; seção Flat",
+    "/images/vida-estudantil/diferenca-kitnet/loft.jpg": "Pé-direito alto com mezanino; seção Loft",
+    "/images/vida-estudantil/diferenca-kitnet/kitnet-butanta-grande-cozinha.jpg": "Cozinha ampla separada; seção JK",
+    "/images/vida-estudantil/diferenca-kitnet/republica.jpg": "Quarto com beliches; seção República (baixa resolução)",
+    "/images/vida-estudantil/diferenca-kitnet/apartamento.jpg": "Cozinha e jantar de apartamento; seção Apartamento",
+    "/images/vida-estudantil/diferenca-kitnet/coliving.jpg": "Área comum compartilhada; seção Co-living"
+  },
+  "tecnologia-busca-moradia-butanta": {
+    "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80": "Notebook com painel de dados (foto genérica)",
+    "/images/fotos/mapa-do-crime-tela.jpg": "Ferramenta de dados sobre o Butantã; seção de dados"
+  },
+  "vale-a-pena-morar-butanta-2026": {
+    "/images/fotos/butantan-vista-do-campus-usp.jpg": "Vista da região a partir do campus da USP",
+    "/images/fotos/usp-area-verde.jpg": "Área verde citada como ponto a favor do bairro"
+  },
+  "vantagens-morar-perto-usp-butanta": {
+    "/images/fotos/usp-praca-do-relogio.jpg": "Praça do Relógio, citada no texto",
+    "/images/fotos/usp-avenida-mello-moraes.jpg": "Avenida arborizada do campus; seção qualidade de vida"
+  },
+  "zona-oeste-sp-valorizacao-butanta": {
+    "/images/fotos/estacao-butanta-vital-brasil.jpg": "Estação Butantã; metrô é fator de valorização",
+    "/images/fotos/usp-instituto-de-psicologia.jpg": "USP; proximidade sustenta a demanda"
+  }
+}

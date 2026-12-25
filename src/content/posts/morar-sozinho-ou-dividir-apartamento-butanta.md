@@ -35,6 +35,9 @@ Vale lembrar que condomínio, IPTU e até o gás de cozinha entram nessa conta. 
 
 ## Morar sozinho: para quem funciona
 
+![Cozinha de uma kitnet com fogão, pia, geladeira e mesa pequena](/images/vida-estudantil/diferenca-kitnet/kitnet-butanta-grande-cozinha.jpg)
+*Exemplo de cozinha de kitnet para uma pessoa.*
+
 Morar sozinho no Butantã faz sentido para quem:
 
 - Precisa de silêncio absoluto para estudar ou trabalhar remotamente

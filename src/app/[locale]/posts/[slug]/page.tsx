@@ -181,7 +181,8 @@ export default async function PostPage({ params }: PostPageProps) {
 
           {/* Cover Image */}
           {post.image && (
-            <div className="relative aspect-[16/9] rounded-xl overflow-hidden mb-10 bg-gray-100">
+            <figure className="mb-10">
+            <div className="relative aspect-[16/9] rounded-xl overflow-hidden bg-gray-100">
               <Image
                 src={post.image}
                 alt={post.title}
@@ -191,6 +192,14 @@ export default async function PostPage({ params }: PostPageProps) {
                 priority
               />
             </div>
+            {post.imageCredit && (
+              <figcaption className="mt-2 text-xs text-gray-400">
+                <a href={post.imageCreditUrl} rel="noopener" target="_blank" className="hover:underline">
+                  {post.imageCredit}
+                </a>
+              </figcaption>
+            )}
+            </figure>
           )}
 
           {post.app && (

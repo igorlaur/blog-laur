@@ -4,6 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "qa": "node scripts/qa-artigos.mjs",
+    "prebuild": "node scripts/qa-artigos.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint"

@@ -8,7 +8,9 @@ author: "Blog Laur"
 readingTime: "4 min"
 featured: true
 trending: true
-image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80"
+image: "/images/fotos/estacao-butanta-vital-brasil.jpg"
+imageCredit: "Foto: Photograph by Mike Peel (www.mikepeel.net). / Wikimedia Commons (CC BY-SA 4.0)"
+imageCreditUrl: "https://commons.wikimedia.org/wiki/File:Butant%C3%A3_Metro_Station_2016_002.jpg"
 slug: "zona-oeste-sp-valorizacao-butanta"
 ---
 
@@ -27,6 +29,9 @@ No Butantã especificamente, o valor médio do aluguel de studios e kitnets subi
 Esse movimento não é isolado. Bairros como Pinheiros e Vila Madalena, que passaram pela mesma curva de valorização anos atrás, hoje praticam aluguéis 30% a 40% superiores. O Butantã está seguindo um caminho parecido — só que ainda no início da aceleração.
 
 ## Por que o Butantã entrou no radar do mercado
+
+![Prédio do Instituto de Psicologia da USP cercado por árvores](/images/fotos/usp-instituto-de-psicologia.jpg)
+*Instituto de Psicologia, na Cidade Universitária da USP. Foto: Fronteira, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vista_do_Instituto_de_Psicologia_da_Universidade_de_S%C3%A3o_Paulo,_Butant%C3%A3,_S%C3%A3o_Paulo,_dezembro_de_2024_(1).jpg) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)).*
 
 Não é por acaso que a região vem atraindo atenção. Alguns motivos explicam o fenômeno:
 
