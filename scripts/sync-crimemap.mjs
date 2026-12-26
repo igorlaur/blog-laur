@@ -43,16 +43,29 @@ function stat(label, test) {
 }
 
 const robbery = stat('Roubos', (id) => id.startsWith('roubo_'))
-const theft = stat('Furtos', (id) => id.startsWith('furto_'))
-const all = stat('Todos os registros', () => true)
-const carBefore = count(2019, (id) => id === 'roubo_veiculo')
-const carNow = count(year, (id) => id === 'roubo_veiculo')
+const walking = stat('Roubo a pedestre', (id) => id === 'roubo_pedestre')
+const car = stat('Roubo de veículo', (id) => id === 'roubo_veiculo')
 const period = `janeiro a ${months[month - 1]}`
 const change = (p) => `${p < 0 ? 'caíram' : 'subiram'} ${Math.abs(p).toFixed(0)}%`
 
+// Painel de roubos do artigo (src/components/PainelRoubos.tsx).
+const types = [
+  ['Roubo de veículo', 'roubo_veiculo'],
+  ['Roubo no interior de veículo', 'roubo_interior_veiculo'],
+  ['Roubo a comércio', 'roubo_comercio'],
+  ['Roubo a pedestre', 'roubo_pedestre'],
+  ['Outros roubos', 'roubo_outros'],
+]
+const panel = {
+  periodo: `janeiro a ${months[month - 1]}`,
+  anos: Array.from({ length: year - 2021 }, (_, i) => ({ ano: 2022 + i, total: count(2022 + i, (id) => id.startsWith('roubo_')) })),
+  tipos: types.map(([nome, key]) => ({ nome, de: count(2022, (id) => id === key), para: count(year, (id) => id === key) })),
+}
+fs.writeFileSync(path.join('src', 'data', 'roubos-butanta.json'), JSON.stringify(panel, null, 2) + '\n')
+
 const title = 'Criminalidade no Butantã: mapa de roubos e furtos'
-const description = `No distrito do Butantã, os roubos registrados ${change(robbery.p)} e os furtos ${change(theft.p)} entre 2022 e ${year} (${period}). Veja o mapa com dados da SSP-SP.`
-const image = 'https://blog.laur.com.br/images/mapa-do-crime-butanta.jpg'
+const description = `No distrito do Butantã, os roubos registrados ${change(robbery.p)} entre 2022 e ${year} (${period}). Veja o mapa com dados da SSP-SP.`
+const image = 'https://blog.laur.com.br/images/mapa-do-crime-butanta-roubos.jpg'
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -75,10 +88,9 @@ const jsonLd = {
 const card = `<section id="btCard" class="bt-card" aria-label="Criminalidade no Butantã">
   <button id="btClose" aria-label="Recolher quadro">✕</button>
   <button id="btOpen">Ver números do Butantã</button>
-  <h1>Criminalidade no distrito do Butantã</h1>
-  <p>Boletins de ocorrência de ${period}: ${year} comparado com 2022.</p>
-  <dl>${robbery.html}${theft.html}${all.html}</dl>
-  <p>Roubo de veículo: de ${number(carBefore)} em 2019 para ${number(carNow)} em ${year} (${signed(percent(carBefore, carNow))}).</p>
+  <h1>Roubos no distrito do Butantã</h1>
+  <p>Roubos registrados de ${period}: ${year} comparado com 2022.</p>
+  <dl>${robbery.html}${walking.html}${car.html}</dl>
   <small>Menos boletins não significa mais segurança. A SSP trocou o sistema de registro entre 2022 e 2023.</small>
   <div class="bt-actions"><button id="btCity">Ver a cidade toda</button><a href="${article}">Ler a análise completa</a></div>
 </section>`

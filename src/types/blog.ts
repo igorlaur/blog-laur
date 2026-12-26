@@ -1,6 +1,7 @@
 export interface PostMetadata {
   app?: string
   appLabel?: string
+  painel?: 'roubos-butanta'
   seoTitle?: string
   title: string
   description: string

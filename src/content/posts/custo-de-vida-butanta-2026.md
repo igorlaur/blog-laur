@@ -8,9 +8,9 @@ author: "Blog Laur"
 readingTime: "5 min"
 featured: true
 trending: false
-image: "/images/fotos/butanta-rua-vila-indiana.jpg"
-imageCredit: "Foto: TiagoLubiana / Wikimedia Commons (CC0)"
-imageCreditUrl: "https://commons.wikimedia.org/wiki/File:Pra%C3%A7a_Santo_Epif%C3%A2nio_-_Vila_Indiana_-_2023.jpg"
+image: "/images/fotos/instituto-butantan.jpg"
+imageCredit: "Foto: Joalpe / Wikimedia Commons (CC BY-SA 4.0)"
+imageCreditUrl: "https://commons.wikimedia.org/wiki/File:Instituto_Butantan_-_S%C3%A3o_Paulo_-_20240531144012.jpg"
 slug: "custo-de-vida-butanta-2026"
 ---
 

@@ -1,0 +1,52 @@
+{
+  "periodo": "janeiro a outubro",
+  "anos": [
+    {
+      "ano": 2022,
+      "total": 1331
+    },
+    {
+      "ano": 2023,
+      "total": 1004
+    },
+    {
+      "ano": 2024,
+      "total": 922
+    },
+    {
+      "ano": 2025,
+      "total": 771
+    },
+    {
+      "ano": 2026,
+      "total": 629
+    }
+  ],
+  "tipos": [
+    {
+      "nome": "Roubo de veículo",
+      "de": 142,
+      "para": 23
+    },
+    {
+      "nome": "Roubo no interior de veículo",
+      "de": 65,
+      "para": 13
+    },
+    {
+      "nome": "Roubo a comércio",
+      "de": 21,
+      "para": 4
+    },
+    {
+      "nome": "Roubo a pedestre",
+      "de": 190,
+      "para": 47
+    },
+    {
+      "nome": "Outros roubos",
+      "de": 893,
+      "para": 531
+    }
+  ]
+}

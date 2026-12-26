@@ -1,40 +1,35 @@
 ---
 title: "Criminalidade no Butantã: como os registros mudaram de 2022 a 2026"
 seoTitle: "Criminalidade no Butantã: dados de 2022 a 2026"
-description: "O total de boletins no distrito do Butantã caiu 4,1% entre 2022 e 2026. Veja a criminalidade geral ano a ano, com dados da SSP-SP, e consulte o mapa."
+description: "Os roubos registrados no distrito do Butantã caíram 52,7% entre 2022 e 2026. Veja o painel ano a ano, com dados da SSP-SP, e consulte o mapa."
 date: "2026-12-23"
 category: "Segurança"
-tags: ["mapa da criminalidade", "mapa de roubos em São Paulo", "segurança no Butantã", "SSP-SP", "furto de celular", "roubo de veículo"]
+tags: ["mapa da criminalidade", "mapa de roubos em São Paulo", "segurança no Butantã", "SSP-SP", "roubo de veículo"]
 author: "Blog Laur"
 featured: true
 trending: true
-image: "/images/mapa-do-crime-butanta.jpg"
+image: "/images/mapa-do-crime-butanta-roubos.jpg"
 app: "/crimemap"
 appLabel: "Abrir o mapa da criminalidade"
+painel: "roubos-butanta"
 ---
 
 Antes de alugar uma kitnet, mudar de bairro ou escolher o caminho da volta para casa, muita gente quer saber **o que de fato é registrado naquela região**. O **SP Mapa do Crime** é um mapa interativo que responde a essa pergunta com dados abertos da Secretaria da Segurança Pública de São Paulo (SSP-SP), sem cadastro e sem custo.
 
 [Abrir o mapa](/crimemap)
 
-## A criminalidade geral no Butantã
+## Quanto os roubos caíram no Butantã
 
-![Quadro do SP Mapa do Crime com a variação de roubos, furtos e total de registros no Butantã](/images/fotos/mapa-do-crime-numeros-butanta.jpg)
-*Resumo do distrito no [SP Mapa do Crime](/crimemap).*
+Entre 2022 e 2026, os **roubos registrados no distrito do Butantã caíram 52,7%**, sempre comparando os meses de janeiro a outubro. A queda aparece em todos os anos da série, como mostra o painel acima.
 
-Somando todos os tipos de boletim no **distrito do Butantã**, sempre de janeiro a outubro:
-
-| Ano | Boletins | Variação sobre o ano anterior |
+| Ano | Queda em relação a 2022 | Queda sobre o ano anterior |
 |---|---|---|
-| 2022 | 2.947 | — |
-| 2023 | 2.829 | −4,0% |
-| 2024 | 2.934 | +3,7% |
-| 2025 | 2.773 | −5,5% |
-| 2026 | 2.825 | +1,9% |
+| 2023 | 24,6% | 24,6% |
+| 2024 | 30,7% | 8,2% |
+| 2025 | 42,1% | 16,4% |
+| 2026 | 52,7% | 18,4% |
 
-De 2022 para 2026, o total **caiu 4,1%**. É uma redução pequena, com altos e baixos no meio do caminho. Por dentro do total, os roubos diminuíram e os furtos aumentaram.
-
-A soma começa em 2022 porque a SSP não publica em formato aberto todos os tipos de crime antes disso. Ela não inclui a base específica de celulares (que se sobrepõe a roubos e furtos) nem crimes sexuais.
+A comparação começa em 2022 porque a SSP não publica em formato aberto todos os tipos de roubo antes disso. A base específica de celulares não entra na soma, porque se sobrepõe às demais. Os outros tipos de registro podem ser consultados no [SP Mapa do Crime](/crimemap).
 
 ## O que dá para fazer no mapa
 
@@ -46,6 +41,10 @@ A soma começa em 2022 porque a SSP não publica em formato aberto todos os tipo
 - **Exportar:** baixar tabelas e imagens em CSV, Excel, PNG ou PDF.
 
 ## Como consultar o seu endereço
+
+![Rua residencial da Vila Indiana, no Butantã, exemplo de endereço que pode ser consultado no mapa](/images/fotos/butanta-rua-vila-indiana.jpg)
+
+*Rua da Vila Indiana. Foto: TiagoLubiana, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pra%C3%A7a_Santo_Epif%C3%A2nio_-_Vila_Indiana_-_2023.jpg) (CC0).*
 
 1. [Abra o mapa](/crimemap) e digite a rua na busca do topo.
 2. Escolha os tipos de crime e o período nos filtros.

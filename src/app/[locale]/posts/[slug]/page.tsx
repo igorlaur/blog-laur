@@ -7,6 +7,7 @@ import { notFound } from 'next/navigation'
 import { getTranslations } from 'next-intl/server'
 import Image from 'next/image'
 import Navigation from '@/components/Navigation'
+import PainelRoubos from '@/components/PainelRoubos'
 
 interface PostPageProps {
   params: Promise<{
@@ -210,6 +211,8 @@ export default async function PostPage({ params }: PostPageProps) {
               {post.appLabel ?? 'Abrir o sistema'} <ArrowRightIcon className="h-4 w-4" />
             </a>
           )}
+
+          {post.painel === 'roubos-butanta' && <PainelRoubos />}
 
           {/* Article Content */}
           <div
